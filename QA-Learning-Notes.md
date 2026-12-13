@@ -16,56 +16,56 @@ testing and Git\
 
 # Learning roadmap and progress
 
-  ------------------------------------------------------------------------
-  Lesson                  Topic                    Status
-  ----------------------- ------------------------ -----------------------
-  1                       Development environment  Covered
-                          and automation           
-                          foundations              
+  -----------------------------------------------------------------------
+  Lesson                 Topic                    Status
+  ---------------------- ------------------------ -----------------------
+  1                      Development environment  Covered
+                         and automation           
+                         foundations              
 
-  2                       Git fundamentals         Completed
+  2                      Git fundamentals         Completed
 
-  3                       GitHub and remote        Completed
-                          repositories             
+  3                      GitHub and remote        Completed
+                         repositories             
 
-  4                       Branches, Pull Requests  In progress ---
-                          and merge conflicts      practical PR exercise
-                                                   to verify
+  4                      Branches, Pull Requests  In progress ---
+                         and merge conflicts      practical PR exercise
+                                                  to verify
 
-  5                       HTML, CSS and the DOM    Upcoming
+  5                      HTML, CSS and the DOM    Upcoming
 
-  Later                   JavaScript/TypeScript,   Planned
-                          API testing, Playwright, 
-                          framework design, CI/CD  
-                          and AI-assisted testing  
-  ------------------------------------------------------------------------
+  Later                  JavaScript/TypeScript,   Planned
+                         API testing, Playwright, 
+                         framework design, CI/CD  
+                         and AI-assisted testing  
+  -----------------------------------------------------------------------
 
 ## Current environment
 
-  --------------------------------------------------------------------------------
-  Tool                                Observed status
-  ----------------------------------- --------------------------------------------
-  Windows PowerShell                  Available
+  ---------------------------------------------------------------------------
+  Tool                           Observed status
+  ------------------------------ --------------------------------------------
+  Windows PowerShell             Available
 
-  Visual Studio Code                  Installed; version observed: 1.147.0
+  Visual Studio Code             Installed; version observed: 1.147.0
 
-  Node.js                             Installed; version observed: v24.23.0
+  Node.js                        Installed; version observed: v24.23.0
 
-  npm                                 Not currently recognised; Node.js
-                                      installation needs administrator-assisted
-                                      repair/reinstallation
+  npm                            Not currently recognised; Node.js
+                                 installation needs administrator-assisted
+                                 repair/reinstallation
 
-  Git                                 Installed; version observed:
-                                      2.56.1.windows.2
+  Git                            Installed; version observed:
+                                 2.56.1.windows.2
 
-  Git Credential Manager              Installed; version observed: 3.1.0
+  Git Credential Manager         Installed; version observed: 3.1.0
 
-  GitHub account                      Available
+  GitHub account                 Available
 
-  GitHub repository                   `https://github.com/SKankekar/qa-learning`
+  GitHub repository              `https://github.com/SKankekar/qa-learning`
 
-  Local learning folder               `C:\Users\sourabh.kankekar\qa-learning`
-  --------------------------------------------------------------------------------
+  Local learning folder          `C:\Users\sourabh.kankekar\qa-learning`
+  ---------------------------------------------------------------------------
 
 **Note:** npm is not required for the Git lessons. When administrator
 access is available, repair/reinstall Node.js with npm selected, reopen
@@ -108,25 +108,25 @@ This is a conceptual workflow, not executable code.
 
 ## 2. Essential development tools
 
-  -----------------------------------------------------------------------
-  Tool                                Purpose
-  ----------------------------------- -----------------------------------
-  Visual Studio Code                  Code editor for writing and
-                                      managing files
+  ---------------------------------------------------------------------
+  Tool                               Purpose
+  ---------------------------------- ----------------------------------
+  Visual Studio Code                 Code editor for writing and
+                                     managing files
 
-  Terminal / PowerShell               Execute commands
+  Terminal / PowerShell              Execute commands
 
-  Node.js                             Runtime for executing JavaScript
-                                      outside a browser
+  Node.js                            Runtime for executing JavaScript
+                                     outside a browser
 
-  npm                                 Package manager for JavaScript
-                                      packages and dependencies
+  npm                                Package manager for JavaScript
+                                     packages and dependencies
 
-  Git                                 Version control system
+  Git                                Version control system
 
-  GitHub                              Online platform for hosting Git
-                                      repositories and collaboration
-  -----------------------------------------------------------------------
+  GitHub                             Online platform for hosting Git
+                                     repositories and collaboration
+  ---------------------------------------------------------------------
 
 ## 3. What is a terminal?
 
@@ -184,19 +184,19 @@ Developers use Git to:
 
 ## 2. Git vs GitHub
 
-  -----------------------------------------------------------------------
-  Git                                 GitHub
-  ----------------------------------- -----------------------------------
-  Version control system              Online platform for hosting Git
-                                      repositories
+  ---------------------------------------------------------------------
+  Git                                GitHub
+  ---------------------------------- ----------------------------------
+  Version control system             Online platform for hosting Git
+                                     repositories
 
-  Runs locally on a computer          Hosts repositories online
+  Runs locally on a computer         Hosts repositories online
 
-  Tracks changes and history          Supports sharing, collaboration and
-                                      code review
+  Tracks changes and history         Supports sharing, collaboration
+                                     and code review
 
-  Can be used without GitHub          Uses Git repositories
-  -----------------------------------------------------------------------
+  Can be used without GitHub         Uses Git repositories
+  ---------------------------------------------------------------------
 
 ## 3. The three areas in the basic Git workflow
 
@@ -324,24 +324,24 @@ remote repository.
 
 ## 3. Important remote commands
 
-  -----------------------------------------------------------------------
-  Command                             Purpose
-  ----------------------------------- -----------------------------------
-  `git remote -v`                     Display remote URLs
+  ---------------------------------------------------------------------
+  Command                            Purpose
+  ---------------------------------- ----------------------------------
+  `git remote -v`                    Display remote URLs
 
-  `git remote add origin URL`         Add a remote
+  `git remote add origin URL`        Add a remote
 
-  `git push`                          Upload local commits
+  `git push`                         Upload local commits
 
-  `git pull`                          Fetch and integrate remote changes
+  `git pull`                         Fetch and integrate remote changes
 
-  `git fetch`                         Download remote updates without
-                                      integrating them into the current
-                                      branch
+  `git fetch`                        Download remote updates without
+                                     integrating them into the current
+                                     branch
 
-  `git clone URL`                     Create a local copy of an existing
-                                      remote repository
-  -----------------------------------------------------------------------
+  `git clone URL`                    Create a local copy of an existing
+                                     remote repository
+  ---------------------------------------------------------------------
 
 ## 4. What is the `main` branch?
 
@@ -427,26 +427,26 @@ Examples:
 
 ## 3. Important branch commands
 
-  -----------------------------------------------------------------------
-  Command                             Purpose
-  ----------------------------------- -----------------------------------
-  `git branch`                        List local branches
+  ---------------------------------------------------------------------
+  Command                            Purpose
+  ---------------------------------- ----------------------------------
+  `git branch`                       List local branches
 
-  `git branch feature-name`           Create a branch
+  `git branch feature-name`          Create a branch
 
-  `git switch branch-name`            Switch to a branch
+  `git switch branch-name`           Switch to a branch
 
-  `git switch -c feature-name`        Create a branch and switch to it
+  `git switch -c feature-name`       Create a branch and switch to it
 
-  `git merge branch-name`             Merge the named branch into the
-                                      current branch
+  `git merge branch-name`            Merge the named branch into the
+                                     current branch
 
-  `git branch -d branch-name`         Delete a branch that Git considers
-                                      safely merged
+  `git branch -d branch-name`        Delete a branch that Git considers
+                                     safely merged
 
-  `git push -u origin branch-name`    Push a branch and set upstream
-                                      tracking
-  -----------------------------------------------------------------------
+  `git push -u origin branch-name`   Push a branch and set upstream
+                                     tracking
+  ---------------------------------------------------------------------
 
 Important distinction:
 
@@ -653,24 +653,125 @@ Review and merge the PR. Finally, verify that the changes are present on
 
 ## 11. Common beginner mistakes
 
-  -----------------------------------------------------------------------
-  Mistake                             Better practice
-  ----------------------------------- -----------------------------------
-  Working directly on `main` for      Use a feature branch when the team
-  every task                          workflow calls for it
+  ---------------------------------------------------------------------
+  Mistake                            Better practice
+  ---------------------------------- ----------------------------------
+  Working directly on `main` for     Use a feature branch when the team
+  every task                         workflow calls for it
 
-  Forgetting to push the branch       Push before creating a PR
+  Forgetting to push the branch      Push before creating a PR
 
-  Writing unclear commit messages     Describe the change briefly
+  Writing unclear commit messages    Describe the change briefly
 
-  Merging without reviewing           Inspect the PR diff and checks
+  Merging without reviewing          Inspect the PR diff and checks
 
-  Ignoring conflict markers           Resolve the conflict deliberately
-                                      and test the result
+  Ignoring conflict markers          Resolve the conflict deliberately
+                                     and test the result
 
-  Forgetting which branch is active   Run `git branch` or `git status`
-                                      before editing
-  -----------------------------------------------------------------------
+  Forgetting which branch is active  Run `git branch` or `git status`
+                                     before editing
+  ---------------------------------------------------------------------
+
+## 13. Local branches vs. remote branches
+
+Git keeps track of branches in two places:
+
+-   **Local branch:** exists on your computer. You can see it with
+    `git branch`.
+-   **Remote branch:** exists on GitHub (or another remote server). You
+    can see its tracking reference with `git branch -r`.
+
+Deleting a local branch does **not** delete the branch on GitHub.
+Deleting a branch on GitHub does **not** automatically delete your local
+branch.
+
+### Delete a merged branch from GitHub
+
+First, switch to `main` and update it:
+
+``` powershell
+git switch main
+git pull origin main
+```
+
+Then delete the remote feature branch:
+
+``` powershell
+git push origin --delete feature/home-work
+git push origin --delete feature/git-branch-practice
+```
+
+A successful deletion prints a message similar to:
+
+``` text
+- [deleted] feature/home-work
+```
+
+Only delete feature branches after confirming their work has been merged
+and you no longer need them. Never delete the repository's default
+`main` branch.
+
+### Delete the local copies too
+
+After switching to `main`, delete the local feature branches:
+
+``` powershell
+git branch -d feature/home-work
+git branch -d feature/git-branch-practice
+```
+
+The `-d` option is the safer delete option: Git checks whether the
+branch has been merged. If Git refuses, do not immediately force-delete
+it; first investigate why.
+
+### Verify and clean up stale remote-tracking references
+
+``` powershell
+git branch
+git branch -r
+git fetch --prune
+git branch -r
+git status
+```
+
+-   `git branch` lists local branches.
+-   `git branch -r` lists remote-tracking branches known to your local
+    repository.
+-   `git fetch --prune` removes stale remote-tracking references for
+    branches that have already been deleted on the server. It does
+    **not** delete branches from GitHub.
+-   `git status` confirms the current branch and whether the working
+    tree is clean.
+
+Expected branch listings after both feature branches are deleted:
+
+``` text
+git branch
+* main
+```
+
+``` text
+git branch -r
+origin/main
+```
+
+### Delete a branch using the GitHub website
+
+1.  Open the repository on GitHub.
+2.  Open the **Branches** page.
+3.  Find the feature branch under your branches.
+4.  Click its trash/delete icon and confirm.
+5.  Refresh the page to verify it is gone.
+
+Keep `main`, which is the default branch.
+
+### Important lesson from the handbook exercise
+
+A Pull Request being merged does not automatically mean every branch has
+been deleted. A merged feature branch can remain visible on GitHub until
+someone deletes it. In our exercise, PR #3 merged `feature/home-work`
+into `main`; the branch still appeared on the Branches page because it
+had not yet been deleted from the remote repository.
 
 ## 12. Interview revision questions
 
@@ -757,3 +858,16 @@ Keep this as one master Markdown file named `QA-Learning-Notes.md`. When
 a new lesson is completed, produce an updated complete version so the
 learner can replace the previous file in the `qa-learning` folder and
 commit the update to GitHub.
+
+## Branch deletion and cleanup
+
+``` powershell
+git switch main
+git pull origin main
+git branch -d feature/branch-name
+git push origin --delete feature/branch-name
+git fetch --prune
+git branch
+git branch -r
+git status
+```
